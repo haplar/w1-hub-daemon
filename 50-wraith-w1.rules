@@ -1,0 +1,2 @@
+# Wraith W1 Mouse - allow non-root access to config interface
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="093a", ATTRS{idProduct}=="522c", MODE="0666", TAG+="uaccess"
